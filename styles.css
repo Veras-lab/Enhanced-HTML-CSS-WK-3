@@ -1,0 +1,74 @@
+/* General Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #388E3C;
+}
+
+/* Main sections */
+main {
+    padding: 20px;
+}
+
+/* Intro Section */
+.intro {
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Tips Section */
+.tips {
+    background-color: #eafaf1;
+    padding: 15px;
+    border: 2px solid #c3e6cb;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.tips ul {
+    padding-left: 20px;
+}
+
+.tips li {
+    margin-bottom: 10px;
+}
+
+/* Quote Section */
+.quote {
+    background-color: #fff;
+    padding: 15px;
+    border-left: 5px solid #4CAF50;
+    font-style: italic;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border-top: 5px solid #388E3C;
+}
+
+/* Box Model Demonstration */
+section {
+    margin: 20px 0;       /* Margin: space outside */
+    padding: 15px;        /* Padding: space inside */
+    border: 2px solid #ccc; /* Border: visible outline */
+    box-sizing: border-box;
+}
